@@ -11,3 +11,7 @@ summary:
 * on unfullscreen
 1 retrieve stored window size
 2 set window to previous size and position, adjust style
+
+detecting fullscreen:
+http://stackoverflow.com/questions/7009080/detecting-full-screen-mode-in-windows?s=1|5.6647
+(maybe not great, but a starting point)
