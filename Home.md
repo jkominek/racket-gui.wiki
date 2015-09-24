@@ -1,8 +1,11 @@
 for implementing tool tips
 
-https://developer.apple.com/library/mac/documentation/Cocoa/Reference/ApplicationKit/Classes/NSView_Class/#//apple_ref/occ/instp/NSView/toolTip
+* https://developer.gnome.org/gtk3/stable/GtkWidget.html#gtk-widget-set-tooltip-text
+** this was straightforward
 
-https://msdn.microsoft.com/en-us/library/windows/desktop/hh298368(v=vs.85).aspx
+* https://developer.apple.com/library/mac/documentation/Cocoa/Reference/ApplicationKit/Classes/NSView_Class/#//apple_ref/occ/instp/NSView/toolTip
+** will be slightly trickier, as the cocoa objects corresponding to the menu-item%s aren't created at the same time as the menu-item%, so the tooltip has to be saved and applied when the cocoa object is.
 
-https://developer.gnome.org/gtk3/stable/GtkWidget.html#gtk-widget-set-tooltip-text
-
+* https://msdn.microsoft.com/en-us/library/windows/desktop/hh298368(v=vs.85).aspx
+** control tooltips involve creating a whole extra window, and setting properties on it
+** menu item tooltips seem to be completely nonexistant, and may require a lot of in-racket work.
